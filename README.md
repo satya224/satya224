@@ -28,6 +28,7 @@
 | Repository | Focus |
 | :--- | :--- |
 | **[kafka-spring-boot-lab](https://github.com/satya224/kafka-spring-boot-lab)** | Hands-on Apache Kafka (KRaft) with Java 21 & Spring Boot — Mermaid architecture diagrams, revision guide, & runnable labs |
+| **pharmacy-management** *(Private)* | Full-stack pharmacy inventory, billing, & management system built with TypeScript |
 | **[low-level-design](https://github.com/satya224/low-level-design)** | Object-oriented design patterns and practical LLD problems in Java |
 | **[e-commerce-app](https://github.com/satya224/e-commerce-app)** | Full-featured backend/e-commerce application |
 | **[google-kubernetes](https://github.com/satya224/google-kubernetes)** | Container orchestration & Kubernetes deployment experiments |
